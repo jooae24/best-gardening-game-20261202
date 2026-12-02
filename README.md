@@ -1,6 +1,12 @@
 # 🌻 SUNGARDEN — Four Seasons, Twelve Crops
 
+[![make.fun bounty](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/jooae24/best-gardening-game-20261202/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/jooae24/best-gardening-game-20261202/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+
 **4 seasons · 12 crops · 8 tools · 6 pests · 4 season storms**
+
+Built for the [make.fun bounty: Make the best gardening game](https://make.fun/bounty/best-gardening-game-20261201-2200).
 
 A complete original gardening game for the make.fun best gardening game
 bounty. Played with keyboard and mouse in desktop Chrome, from static files
